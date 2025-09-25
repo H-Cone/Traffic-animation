@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.sky{
+    width: 100%;
+    height: 310px;
+}
+
+.houses{
+    z-index: 100;
+    width: 100%;
+    position: relative;
+    bottom: 370px;
+}
+
+div {
+    width: 100%;
+    height: 15px;
+    background-color: #58f758;
+    position: relative;
+    bottom: 555px;
+}
+
+.road1{
+    width: 100%;
+    height: 260px;
+    position: relative;
+    bottom: 555px;
+}
+
+.road2{
+    width: 100%;
+    height: 260px;
+    position: relative;
+    bottom: 800px;
+}
+
+.light{
+    height: 130px;
+    position: relative;
+    bottom: 780px;
+    right: 600px;
+}
+
+.light2{
+    height: 130px;
+    position: relative;
+    bottom: 780px;
+    z-index: 100;
+}
+
+.light3{  
+    height: 130px;
+    position: relative;
+    bottom: 780px;
+    left: 300px;
+} 
+
+.light4{
+    height: 130px;
+    position: relative;
+    bottom: 1025px;
+    right: 600px;
+    z-index: 100;
+}
+
+.light5{
+    height: 130px;
+    position: relative;
+    bottom: 1025px;
+    z-index: 100;
+}
+
+.light6{
+    height: 130px;
+    position: relative;
+    bottom: 1025px;
+    left: 300px;
+}
+
+.woman{
+    height: 150px;
+    position: relative;
+    bottom: 528px;
+    z-index: 100;  
+    animation-name: woman;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes woman {
+    from{
+        transform: translate(-300px, 0px);
+    }
+
+    to{
+        transform: translate(1200px, 0px);
+    }
+}
+
+.man{
+    height: 150px;
+    position: relative;
+    bottom: 538px;
+    z-index: 100;
+    animation-name: man;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes man {
+    from{
+        transform: translate(1200px, 0px);
+    }
+
+    to{
+        transform: translate(-300px, 0px);
+    }
+}
+
+.rcar{
+    position: relative;
+    bottom: 940px;
+    z-index: 100;
+    height: 100px;
+    animation-name: rcar;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes rcar {
+    from{
+        transform: translate(-300px, 0px);
+    }
+
+    to{
+        transform: translate(1400px, 0px);
+    }
+}
+
+.aPLANE{
+    z-index: 100;
+    position: relative;
+    bottom: 420px;
+    left: 400px;
+    height: 100px;
+    animation-name: aPLANE;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes aPLANE {
+    from{
+        transform: translate(0px, 0px);
+    }
+
+    to{
+        transform: translate(-1000px, 0px);
+    }
+}
+
+.aHELI{
+    z-index: 100;
+    position: relative;
+    bottom: 250px;
+    left: 200px;
+    height: 200px;
+    animation-name: aHELI;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes aHELI {
+    from{
+        transform: translate(0px, 0px);
+    }
+
+    to{
+        transform: translate(-1100px, 0px);
+    }
+}
+
+.bicycle{
+    position: relative;
+    bottom: 770px;
+    z-index: 100;
+    height: 150px;
+    animation-name: bicycle;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes bicycle {
+    from{
+        transform: translate(-300px, 0px);
+    }
+
+    to{
+        transform: translate(1200px, 0px);
+    }
+}
+
+.truck{
+    position: relative;
+    bottom: 770px;
+    z-index: 100;
+    height: 220px;
+    left: 200px;
+    animation-name: truck;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes truck {
+    from{
+        transform: translate(-900px, 0px);
+    }
+
+    to{
+        transform: translate(1200px, 0px);
+    }
+}
+
+
+.truck2{
+    position: relative;
+    bottom: 970px;
+    z-index: 100;
+    height: 220px;
+    left: 200px;
+    animation-name: truck2;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes truck2 {
+    from{
+        transform: translate(1000px, 0px);
+    }
+
+    to{
+        transform: translate(-900px, 0px);
+    }
+}
+
+.cab{
+    position: relative;
+    bottom: 1100px;
+    z-index: 100;
+    height: 220px;
+    left: 200px;
+    animation-name: cab;
+    animation-duration: 6s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes cab {
+    from{
+        transform: translate(1000px, 0px);
+    }
+
+    to{
+        transform: translate(-900px, 0px);
+    }
+}
+
+.okada{
+    position: relative;
+    bottom: 1090px;
+    z-index: 100;
+    height: 220px;
+    left: 500px;
+    animation-name: okada;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes okada {
+    from{
+        transform: translate(1000px, 0px);
+    }
+
+    to{
+        transform: translate(-900px, 0px);
+    }
+}
+
+.sign{
+    z-index: 100;
+    position: relative;
+    bottom: 180px;
+    left: 500px;
+}
+
+.birds{
+    z-index: 100;
+    position: relative;
+    bottom: 280px;
+    left: 100px;
+}
+
+/* 
+.birds2{
+    height: 500px;
+    right: 320px;
+    z-index: 100;
+    position: relative;
+    bottom: 400px;
+} */
